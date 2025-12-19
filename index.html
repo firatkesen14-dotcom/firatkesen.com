@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fırat Kesen | Industrial Designer</title>
+  <meta name="description" content="Fırat Kesen is an Industrial Designer based in Turkey, specializing in transportation design, medical devices, and product design. View portfolio and get in touch.">
+  <meta name="keywords" content="Industrial Designer, Product Design, Transportation Design, Medical Design, Fırat Kesen, METU, Turkey">
+  <meta name="author" content="Fırat Kesen">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fırat Kesen | Industrial Designer">
+  <meta property="og:description" content="Industrial Designer specializing in transportation, medical, and product design. Based in Turkey.">
+  <meta property="og:site_name" content="Fırat Kesen Portfolio">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fırat Kesen | Industrial Designer">
+  <meta name="twitter:description" content="Industrial Designer specializing in transportation, medical, and product design.">
+  
+  <!-- Canonical -->
+  <link rel="canonical" href="https://firatkesen.com">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" onclick="scrollToTop()">FK</a>
+      
+      <!-- Desktop Menu -->
+      <div class="nav-menu desktop-menu">
+        <a href="#about" class="nav-link" onclick="scrollToSection('about')">About</a>
+        <a href="#projects" class="nav-link" onclick="scrollToSection('projects')">Projects</a>
+        <a href="#contact" class="nav-link" onclick="scrollToSection('contact')">Contact</a>
+      </div>
+      
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+        <i data-lucide="menu" class="menu-icon"></i>
+        <i data-lucide="x" class="close-icon hidden"></i>
+      </button>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <a href="#about" class="mobile-nav-link" onclick="scrollToSection('about')">About</a>
+      <a href="#projects" class="mobile-nav-link" onclick="scrollToSection('projects')">Projects</a>
+      <a href="#contact" class="mobile-nav-link" onclick="scrollToSection('contact')">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-gradient"></div>
+    <div class="hero-grid"></div>
+    
+    <div class="hero-content">
+      <p class="hero-overline animate-fade-up">Industrial Designer</p>
+      <h1 class="hero-title animate-fade-up stagger-1">
+        <span class="text-gradient">Fırat Kesen</span>
+      </h1>
+      <p class="hero-description animate-fade-up stagger-2">
+        Creating innovative design solutions that bridge aesthetics and functionality. 
+        Specializing in transportation, medical devices, and product design.
+      </p>
+      
+      <div class="hero-buttons animate-fade-up stagger-3">
+        <button class="btn btn-primary" onclick="scrollToSection('projects')">
+          View Projects
+          <i data-lucide="arrow-right" class="btn-icon"></i>
+        </button>
+        <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+          Get in Touch
+        </button>
+      </div>
+    </div>
+    
+    <button class="scroll-indicator animate-fade-in stagger-4" onclick="scrollToSection('about')">
+      <i data-lucide="chevron-down" class="scroll-icon"></i>
+    </button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section section-padding">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-content">
+          <p class="section-overline">About</p>
+          <h2 class="section-title">Background</h2>
+          <p class="about-text">
+            I am an Industrial Designer with a passion for creating meaningful products that improve 
+            people's lives. With expertise in transportation design, medical devices, and consumer 
+            products, I bring a multidisciplinary approach to every project.
+          </p>
+          <p class="about-text">
+            Currently based in Turkey, I combine traditional design principles with cutting-edge 
+            technology to develop innovative solutions that stand the test of time.
+          </p>
+        </div>
+        
+        <div class="about-details">
+          <div class="detail-card">
+            <h3 class="detail-title">Education</h3>
+            <p class="detail-text">Middle East Technical University (METU)</p>
+            <p class="detail-subtext">Industrial Design</p>
+          </div>
+          
+          <div class="detail-card">
+            <h3 class="detail-title">Expertise</h3>
+            <div class="expertise-tags">
+              <span class="tag">Transportation Design</span>
+              <span class="tag">Medical Devices</span>
+              <span class="tag">Product Design</span>
+              <span class="tag">CAD/3D Modeling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section section-padding">
+    <div class="projects-gradient"></div>
+    <div class="section-container">
+      <p class="section-overline">Portfolio</p>
+      <h2 class="section-title">Projects</h2>
+      
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-placeholder">
+            <i data-lucide="image" class="project-icon"></i>
+            <p class="project-coming">Coming Soon</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Transportation Design</h3>
+            <p class="project-category">Automotive</p>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <div class="project-placeholder">
+            <i data-lucide="image" class="project-icon"></i>
+            <p class="project-coming">Coming Soon</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Medical Device</h3>
+            <p class="project-category">Healthcare</p>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <div class="project-placeholder">
+            <i data-lucide="image" class="project-icon"></i>
+            <p class="project-coming">Coming Soon</p>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Consumer Product</h3>
+            <p class="project-category">Lifestyle</p>
+          </div>
+        </div>
+      </div>
+      
+      <p class="projects-note">More projects will be added soon.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="contact-glow"></div>
+    <div class="section-container">
+      <p class="section-overline">Contact</p>
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="contact-intro">
+        I'm always interested in hearing about new projects and opportunities.
+      </p>
+      
+      <div class="contact-grid">
+        <a href="mailto:firatkesen7@gmail.com" class="contact-card">
+          <div class="contact-icon-wrapper">
+            <i data-lucide="mail" class="contact-icon"></i>
+          </div>
+          <p class="contact-label">Email</p>
+          <p class="contact-value">firatkesen7@gmail.com</p>
+        </a>
+        
+        <a href="tel:+905551234567" class="contact-card">
+          <div class="contact-icon-wrapper">
+            <i data-lucide="phone" class="contact-icon"></i>
+          </div>
+          <p class="contact-label">Phone (Turkey)</p>
+          <p class="contact-value">+90 555 123 4567</p>
+        </a>
+        
+        <a href="tel:+15551234567" class="contact-card">
+          <div class="contact-icon-wrapper">
+            <i data-lucide="phone" class="contact-icon"></i>
+          </div>
+          <p class="contact-label">Phone (USA)</p>
+          <p class="contact-value">+1 555 123 4567</p>
+        </a>
+        
+        <div class="contact-card">
+          <div class="contact-icon-wrapper">
+            <i data-lucide="map-pin" class="contact-icon"></i>
+          </div>
+          <p class="contact-label">Location</p>
+          <p class="contact-value">Turkey</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-text">© 2024 Fırat Kesen. All rights reserved.</p>
+      <p class="footer-tagline">Designed with passion for innovation</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
